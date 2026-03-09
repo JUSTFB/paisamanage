@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "4877507915",
+    "project_id": "cashflow-dec31",
+    "storage_bucket": "cashflow-dec31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4877507915:android:07355822438c23a7f29cce",
+        "android_client_info": {
+          "package_name": "com.example.cashflow_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "4877507915-p0nnmd2j4stgus33n4fu78n3coeomojp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cashflow_tracker",
+            "certificate_hash": "dff55b230a40fb472d5aea4ccdb1df6e2a7db3ce"
+          }
+        },
+        {
+          "client_id": "4877507915-vne1o4lt862i8pqruaj3trcmmap8c3c7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSnyrm_KHYKnJF6UcLNUs_dabFbPcCr9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "4877507915-vne1o4lt862i8pqruaj3trcmmap8c3c7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
